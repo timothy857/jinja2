@@ -1,0 +1,136 @@
+/* custom styles for Latzore site */
+body {
+    padding-top: 60px;
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #007bff 0%, #28a745 100%);
+    color: white;
+}
+
+.collection-section {
+    padding: 60px 0;
+}
+
+.collection-section h2 {
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+.bg-white {
+    background-color: #ffffff !important;
+}
+
+.bg-secondary {
+    background-color: #6c757d !important;
+}
+
+.text-primary {
+    color: #007bff !important;
+}
+
+/* New color styles */
+.bg-red {
+    background-color: #dc3545 !important;
+}
+
+.bg-blue {
+    background-color: #007bff !important;
+}
+
+.bg-black {
+    background-color: #000000 !important;
+}
+
+.text-white {
+    color: #ffffff !important;
+}
+
+.text-red {
+    color: #dc3545 !important;
+}
+
+.text-blue {
+    color: #007bff !important;
+}
+
+.text-black {
+    color: #000000 !important;
+}
+
+.btn-red {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+.btn-red:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card-header {
+    background: linear-gradient(45deg, #007bff, #28a745);
+    color: white;
+    font-weight: bold;
+}
+
+.section-men {
+    background: linear-gradient(135deg, #000000 0%, #ffffff 100%);
+    color: white;
+}
+
+.section-women {
+    background: linear-gradient(135deg, #dc3545 0%, #007bff 100%);
+    color: white;
+}
+
+.text-danger {
+    color: #dc3545 !important;
+}
+
+.btn-light {
+    background-color: white;
+    border-color: white;
+    color: #007bff;
+}
+
+.btn-light:hover {
+    background-color: #e9ecef;
+    border-color: #e9ecef;
+    color: #0056b3;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #343a40;
+    color: white;
+    margin-top: 40px;
+}

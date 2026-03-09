@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block title %}Welcome to Latzore{% endblock %}
+
+{% block content %}
+<!-- Hero banner -->
+<div class="hero-section py-5 text-center text-white">
+    <h1 class="display-4">Discover Latzore</h1>
+    <p class="lead mb-4">Electronics, stylish clothing, and shoes for the whole family.</p>
+    <a href="{% url 'theapp:about' %}" class="btn btn-light btn-lg">Learn more about us</a>
+</div>
+
+<!-- Men's Collection -->
+<div class="collection-section py-5 bg-light">
+    <div class="container">
+        <h2 class="mb-4 text-center text-primary">Men's Collection</h2>
+        <div class="row gallery g-3">
+            <div class="col-md-6">
+                <img src="https://source.unsplash.com/600x400/?mens-shoes" alt="Men's Shoes" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-6">
+                <img src="https://source.unsplash.com/600x400/?mens-clothing" alt="Men's Clothing" class="img-fluid rounded shadow">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Women's Collection -->
+<div class="collection-section py-5 bg-white">
+    <div class="container">
+        <h2 class="mb-4 text-center text-danger">Women's Collection</h2>
+        <div class="row gallery g-3">
+            <div class="col-md-6">
+                <img src="https://source.unsplash.com/600x400/?womens-shoes" alt="Women's Shoes" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-6">
+                <img src="https://source.unsplash.com/600x400/?womens-clothing" alt="Women's Clothing" class="img-fluid rounded shadow">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Featured Electronics -->
+<div class="collection-section py-5 bg-secondary text-white">
+    <div class="container">
+        <h2 class="mb-4 text-center">Electronics & More</h2>
+        <div class="row gallery g-3">
+            <div class="col-sm-6 col-md-4">
+                <img src="https://source.unsplash.com/400x300/?electronics" alt="Electronics" class="img-fluid rounded">
+            </div>
+            <div class="col-sm-6 col-md-4">
+                <img src="https://source.unsplash.com/400x300/?kids-fashion" alt="Children's Clothing" class="img-fluid rounded">
+            </div>
+            <div class="col-sm-6 col-md-4">
+                <img src="https://source.unsplash.com/400x300/?accessories" alt="Accessories" class="img-fluid rounded">
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
